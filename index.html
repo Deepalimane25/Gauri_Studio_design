@@ -25,9 +25,9 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main class="hero" id="home">
-      <header class="site-header">
-        <nav class="navbar container-fluid page-gutter">
+    <main class="hero d-flex flex-column" id="home">
+      <header class="site-header flex-shrink-0">
+        <nav class="navbar container-fluid page-gutter justify-content-between">
           <a class="brand-mark" href="#home" aria-label="Gauri Designing Studio home">
             <img class="brand-logo" src="assets/images/logo.png" alt="">
           </a>
@@ -37,13 +37,13 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            Let’s talk <span aria-hidden="true">↗</span>
+            Let’s talk <span>↗</span>
           </a>
         </nav>
       </header>
 
-      <section class="hero-content container-fluid page-gutter">
-        <div class="row">
+      <section class="hero-content container-fluid page-gutter d-flex flex-grow-1 align-items-center">
+        <div class="row w-100">
           <div class="col-12 col-lg-8 col-xl-7">
             <h1 class="heading" id="hero-title">
               <span>Heritage drapes</span>,<br>
@@ -54,9 +54,9 @@
               and kids’ sarees — designed in the Maharashtrian tradition at
               Gauri Designing Studio.
             </p>
-            <div class="hero-actions">
+            <div class="hero-actions d-flex flex-wrap align-items-center gap-4 mt-4">
               <a
-                class="btn button-primary"
+                class="btn button-primary d-inline-flex align-items-center gap-2"
                 href=""
                 target="_blank"
               >
@@ -76,9 +76,9 @@
       </section>
     </main>
 
-    <div class="marquee" aria-label="Draped with intention">
-      <div class="marquee-track">
-        <div class="marquee-group">
+    <div class="marquee">
+      <div class="marquee-track d-flex align-items-center">
+        <div class="marquee-group d-flex align-items-center gap-2">
           <span>DRAPED WITH INTENTION</span>
           <b>-</b>
           <span>MADE FOR MOVEMENT</span>
@@ -86,7 +86,7 @@
           <span>ROOTED IN YOU</span>
           <b>-</b>
         </div>
-        <div class="marquee-group" aria-hidden="true">
+        <div class="marquee-group d-flex align-items-center gap-2">
           <span>DRAPED WITH INTENTION</span>
           <b>-</b>
           <span>MADE FOR MOVEMENT</span>
@@ -94,7 +94,7 @@
           <span>ROOTED IN YOU</span>
           <b>-</b>
         </div>
-        <div class="marquee-group" aria-hidden="true">
+        <div class="marquee-group d-flex align-items-center gap-2">
           <span>DRAPED WITH INTENTION</span>
           <b>-</b>
           <span>MADE FOR MOVEMENT</span>
@@ -102,7 +102,7 @@
           <span>ROOTED IN YOU</span>
           <b>-</b>
         </div>
-        <div class="marquee-group" aria-hidden="true">
+        <div class="marquee-group d-flex align-items-center gap-2">
           <span>DRAPED WITH INTENTION</span>
           <b>-</b>
           <span>MADE FOR MOVEMENT</span>
@@ -113,15 +113,15 @@
       </div>
     </div>
 
-    <section class="collections" id="collections" aria-labelledby="collections-title">
+    <section class="collections" id="collections" >
       <h2 class="section-heading" id="collections-title">Our Collections</h2>
-      <div class="collections-divider" aria-hidden="true">
+      <div class="collections-divider d-flex align-items-center justify-content-center gap-2">
         <span></span>
         <i></i>
         <span></span>
       </div>
 
-      <div class="collection-grid row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 row-cols-xxl-5 g-4">
+      <div class="collection-grid row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 row-cols-xxl-5 g-4 mx-auto">
         <article class="collection-card col">
           <div class="collection-image">
             <img
@@ -131,7 +131,7 @@
           </div>
           <h3>Ready-to-Wear Sarees</h3>
           <p>Pre-draped, worn in minutes</p>
-          <span class="collection-link">Ask on WhatsApp <b aria-hidden="true">↗</b></span>
+          <span class="collection-link">Ask on WhatsApp <b>↗</b></span>
         </article>
 
         <article class="collection-card col">
@@ -143,7 +143,7 @@
           </div>
           <h3>Nauvari Sarees</h3>
           <p>The nine-yard Maharashtrian drape</p>
-          <span class="collection-link">Ask on WhatsApp <b aria-hidden="true">↗</b></span>
+          <span class="collection-link">Ask on WhatsApp <b>↗</b></span>
         </article>
 
         <article class="collection-card col">
@@ -155,7 +155,7 @@
           </div>
           <h3>Kids’ Sarees</h3>
           <p>Easy-to-wear sarees and Nauvari</p>
-          <span class="collection-link">Ask on WhatsApp <b aria-hidden="true">↗</b></span>
+          <span class="collection-link">Ask on WhatsApp <b>↗</b></span>
         </article>
 
         <article class="collection-card col">
@@ -166,8 +166,8 @@
             >
           </div>
           <h3>Designer Blouses</h3>
-          <p>Necklines, sleeves and detail, made for you</p>
-          <span class="collection-link">Ask on WhatsApp <b aria-hidden="true">↗</b></span>
+          <p>Necklines, sleeves and details</p>
+          <span class="collection-link">Ask on WhatsApp <b>↗</b></span>
         </article>
 
         <article class="collection-card col">
@@ -179,15 +179,15 @@
           </div>
           <h3>Custom Stitching</h3>
           <p>Stitched to your measurements</p>
-          <span class="collection-link">Ask on WhatsApp <b aria-hidden="true">↗</b></span>
+          <span class="collection-link">Ask on WhatsApp <b>↗</b></span>
         </article>
       </div>
     </section>
 
-    <section class="studio-story" aria-label="Our story">
+    <section class="studio-story">
       <h2 class="maker-heading" id="maker-heading">
         <span>HOME<br>MAKER</span>
-        <i class="maker-arrow" aria-hidden="true"></i>
+        <i class="maker-arrow"></i>
         <span>STUDIO<br>FOUNDER</span>
       </h2>
 
@@ -217,15 +217,15 @@
       >
     </section>
 
-    <section class="studio-gallery" aria-labelledby="gallery-title">
+    <section class="studio-gallery">
       <h2 class="studio-gallery-title" id="gallery-title">From the Studio</h2>
-      <div class="collections-divider studio-gallery-divider" aria-hidden="true">
+      <div class="collections-divider studio-gallery-divider">
         <span></span>
         <i></i>
         <span></span>
       </div>
 
-      <div class="studio-gallery-filters d-flex flex-wrap justify-content-center gap-2" aria-hidden="true">
+      <div class="studio-gallery-filters d-flex flex-wrap justify-content-center gap-2">
         <span class="gallery-filter is-active">All</span>
         <span class="gallery-filter">Sarees</span>
         <span class="gallery-filter">Nauvari</span>
@@ -234,26 +234,29 @@
         <span class="gallery-filter">Studio</span>
       </div>
 
-      <div class="studio-gallery-grid row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-        <div class="studio-gallery-column col">
-          <figure class="studio-gallery-item gallery-paithani" data-category="sarees">
+      <div class="studio-gallery-grid row row-cols-1 row-cols-md-3 g-4 mx-auto">
+        <div class="studio-gallery-column col d-flex flex-column gap-4">
+          <figure class="studio-gallery-item gallery-paithani d-flex flex-column flex-grow-1" data-category="sarees">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/hero_background.jpg"
               alt="Model wearing a maroon and gold saree"
               loading="lazy"
             >
             <figcaption>Maroon silk saree</figcaption>
           </figure>
-          <figure class="studio-gallery-item" data-category="nauvari">
+          <figure class="studio-gallery-item d-flex flex-column flex-grow-1" data-category="nauvari">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/nauvari%20sarees.jpg"
               alt="Model wearing a traditional Nauvari saree"
               loading="lazy"
             >
             <figcaption>Nine-yard Nauvari drape</figcaption>
           </figure>
-          <figure class="studio-gallery-item gallery-portrait-short" data-category="kids">
+          <figure class="studio-gallery-item gallery-portrait-short d-flex flex-column flex-grow-1" data-category="kids">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/kids%20sarees.png"
               alt="Girl wearing a festive saree"
               loading="lazy"
@@ -262,25 +265,28 @@
           </figure>
         </div>
 
-        <div class="studio-gallery-column col">
-          <figure class="studio-gallery-item" data-category="blouses">
+        <div class="studio-gallery-column col d-flex flex-column gap-4">
+          <figure class="studio-gallery-item d-flex flex-column flex-grow-1" data-category="blouses">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/Designer%20Blouses.jpg"
               alt="Embroidered blouse back design"
               loading="lazy"
             >
             <figcaption>Embroidered back neckline</figcaption>
           </figure>
-          <figure class="studio-gallery-item gallery-square" data-category="studio">
+          <figure class="studio-gallery-item gallery-square d-flex flex-column flex-grow-1" data-category="studio">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/Custom%20Stitching.jpg"
               alt="Saree fabric being measured for stitching"
               loading="lazy"
             >
             <figcaption>Zari border, up close</figcaption>
           </figure>
-          <figure class="studio-gallery-item" data-category="kids">
+          <figure class="studio-gallery-item d-flex flex-column flex-grow-1" data-category="kids">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/kids%20sarees.png"
               alt="Child dressed in a traditional saree"
               loading="lazy"
@@ -289,33 +295,37 @@
           </figure>
         </div>
 
-        <div class="studio-gallery-column col">
-          <figure class="studio-gallery-item" data-category="sarees">
+        <div class="studio-gallery-column col d-flex flex-column gap-4">
+          <figure class="studio-gallery-item d-flex flex-column flex-grow-1" data-category="sarees">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/Ready%20to%20wear%20saree.jpg"
               alt="Model in a pre-draped saree"
               loading="lazy"
             >
             <figcaption>Pre-draped georgette</figcaption>
           </figure>
-          <figure class="studio-gallery-item gallery-landscape" data-category="studio">
+          <figure class="studio-gallery-item gallery-landscape d-flex flex-column flex-grow-1" data-category="studio">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/Custom%20Stitching.jpg"
               alt="Custom saree stitching in progress"
               loading="lazy"
             >
             <figcaption>Measured for custom stitching</figcaption>
           </figure>
-          <figure class="studio-gallery-item gallery-shelf" data-category="sarees">
+          <figure class="studio-gallery-item gallery-shelf d-flex flex-column flex-grow-1" data-category="sarees">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/Ready%20to%20wear%20saree.jpg"
               alt="Ready-to-wear saree collection"
               loading="lazy"
             >
             <figcaption>A classic saree, ready to wear</figcaption>
           </figure>
-          <figure class="studio-gallery-item gallery-wide" data-category="studio">
+          <figure class="studio-gallery-item gallery-wide d-flex flex-column flex-grow-1" data-category="studio">
             <img
+              class="img-fluid flex-grow-1"
               src="assets/images/Custom%20Stitching.jpg"
               alt="Tailor measuring a saree for custom stitching"
               loading="lazy"
@@ -326,17 +336,17 @@
       </div>
     </section>
 
-    <section class="testimonials d-grid align-content-center text-center" aria-labelledby="testimonials-title">
+    <section class="testimonials d-flex flex-column justify-content-center text-center">
       <div class="testimonial-content w-100 mx-auto">
         <h2 class="section-heading" id="testimonials-title">Kind Words</h2>
-        <div class="collections-divider testimonials-divider" aria-hidden="true">
+        <div class="collections-divider testimonials-divider">
           <span></span>
           <i></i>
           <span></span>
         </div>
 
         <figure class="m-0">
-          <span class="testimonial-quote-mark" aria-hidden="true">“</span>
+          <span class="testimonial-quote-mark">“</span>
           <blockquote class="testimonial-quote m-0">
             “The tradition I love, with the freedom to move through the day as myself.”
           </blockquote>
@@ -347,18 +357,18 @@
           </figcaption>
         </figure>
 
-        <div class="testimonial-controls d-flex align-items-center justify-content-center gap-1 mt-5" aria-hidden="true">
-          <span class="testimonial-arrow">‹</span>
-          <span class="testimonial-indicator is-active"></span>
-          <span class="testimonial-indicator"></span>
-          <span class="testimonial-indicator"></span>
-          <span class="testimonial-arrow">›</span>
+        <div class="testimonial-controls d-flex align-items-center justify-content-center gap-1 mt-5">
+          <span class="testimonial-arrow d-flex align-items-center justify-content-center">‹</span>
+          <span class="testimonial-indicator d-flex align-items-center justify-content-center is-active"></span>
+          <span class="testimonial-indicator d-flex align-items-center justify-content-center"></span>
+          <span class="testimonial-indicator d-flex align-items-center justify-content-center"></span>
+          <span class="testimonial-arrow d-flex align-items-center justify-content-center">›</span>
         </div>
       </div>
     </section>
 
-    <section class="enquiry-section" aria-labelledby="enquiry-title">
-      <div class="row g-1">
+    <section class="enquiry-section">
+      <div class="row g-1 mx-0">
         <div class="col-lg-5 enquiry-image-wrap">
           <img
             class="enquiry-image"
@@ -382,26 +392,26 @@
                 </div>
                 <fieldset class="col-12">
                   <legend class="form-label">Collection interest</legend>
-                  <div class="enquiry-options">
+                  <div class="enquiry-options d-flex flex-wrap gap-2">
                     <label class="enquiry-choice">
                       <input class="visually-hidden" type="checkbox" name="interest" value="Ready-to-Wear Sarees">
-                      <span>Ready-to-Wear Sarees</span>
+                      <span class="d-block">Ready-to-Wear Sarees</span>
                     </label>
                     <label class="enquiry-choice">
                       <input class="visually-hidden" type="checkbox" name="interest" value="Nauvari Sarees">
-                      <span>Nauvari Sarees</span>
+                      <span class="d-block">Nauvari Sarees</span>
                     </label>
                     <label class="enquiry-choice">
                       <input class="visually-hidden" type="checkbox" name="interest" value="Kids’ Sarees">
-                      <span>Kids’ Sarees</span>
+                      <span class="d-block">Kids’ Sarees</span>
                     </label>
                     <label class="enquiry-choice">
                       <input class="visually-hidden" type="checkbox" name="interest" value="Designer Blouses">
-                      <span>Designer Blouses</span>
+                      <span class="d-block">Designer Blouses</span>
                     </label>
                     <label class="enquiry-choice">
                       <input class="visually-hidden" type="checkbox" name="interest" value="Custom Stitching">
-                      <span>Custom Stitching</span>
+                      <span class="d-block">Custom Stitching</span>
                     </label>
                   </div>
                 </fieldset>
@@ -418,10 +428,10 @@
                   <textarea class="form-control" id="enquiry-message" name="message" rows="3" placeholder="Tell us about the look you have in mind..."></textarea>
                 </div>
                 <div class="col-12">
-                  <button class="btn button-primary enquiry-submit" type="button">
-                    <span class="chat-icon enquiry-chat-icon" aria-hidden="true"></span>
+                  <button class="btn button-primary enquiry-submit d-inline-flex align-items-center gap-2" type="button">
+                    <span class="chat-icon enquiry-chat-icon"></span>
                     Send via WhatsApp
-                    <span class="button-arrow" aria-hidden="true">↗</span>
+                    <span class="button-arrow">↗</span>
                   </button>
                 </div>
               </div>
@@ -433,7 +443,7 @@
 
     <footer class="site-footer d-flex flex-wrap justify-content-between align-items-center gap-3">
       <p class="mb-0">© 2026 Gauri Designing Studio</p>
-      <a href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      <a href="#home">Back to top <span>↑</span></a>
     </footer>
   </body>
 </html>
